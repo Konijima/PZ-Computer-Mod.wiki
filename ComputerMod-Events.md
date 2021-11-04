@@ -1,3 +1,10 @@
+## Require
+  
+To use the ComputerMod object you must require it in your script file.
+```lua
+require("Computer/ComputerMod")
+```
+
 ## Add Event
 ```lua
 function OnComputerAfterBoot(computer)
