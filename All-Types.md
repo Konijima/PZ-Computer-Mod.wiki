@@ -1,4 +1,4 @@
-## Primitive LUA Types
+## Primitive Types
 ```lua
 string = "string"
 number = 123
@@ -6,7 +6,7 @@ boolean = true
 table = {}
 ```
   
-## Computer Classes Types
+## Computer Classes
 ```lua
 ComputerAddon = require("Computer/ComputerAddon")
 ComputerEvent = require("Computer/ComputerEvent")
