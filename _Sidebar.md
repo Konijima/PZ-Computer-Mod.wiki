@@ -4,7 +4,6 @@
 
 ## Creating Addon
 - [How-to](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerAddon)
-- [Server Distribution](https://github.com/Konijima/PZ-Computer-Mod/wiki/Server-Distribution)
 - [Example/Template](https://github.com/Konijima/PZ-Computer-Addon)
 
 ## ComputerMod
