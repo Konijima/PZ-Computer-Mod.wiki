@@ -19,4 +19,4 @@
 - [Creating Custom Medium](https://github.com/Konijima/PZ-Computer-Mod/wiki/Creating-Custom-Medium)
 - [File](https://github.com/Konijima/PZ-Computer-Mod/wiki/File)
 - [Game](https://github.com/Konijima/PZ-Computer-Mod/wiki/Game)
-- [Software]()
+- [Software](https://github.com/Konijima/PZ-Computer-Mod/wiki/Software)
