@@ -7,7 +7,7 @@
 - [Example]()
 
 ## ComputerMod
-- [Methods]()
+- [Methods](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerMod-Methods)
 - [Events](https://github.com/Konijima/PZ-Computer-Mod/wiki/Events)
 - [Utilities]()
 - [SoundManager]()
