@@ -14,7 +14,7 @@
 
 ## Classes
 - [Computer](https://github.com/Konijima/PZ-Computer-Mod/wiki/Classes-Computer)
-- [BaseHardware]()
+- [Creating Custom Hardware](https://github.com/Konijima/PZ-Computer-Mod/wiki/Creating-Custom-Hardware)
 - [BaseDrive]()
 - [BaseMedium]()
 - [File]()
