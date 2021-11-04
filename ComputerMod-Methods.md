@@ -10,13 +10,13 @@ require("Computer/ComputerMod")
   
 ComputerMod.**GetAllHardwareTypes**()  
 ```lua
-return all hardware classes
+return a table with all available hardware classes
 ```
   
   
 ComputerMod.**GetHardwareType**(type string)  
 ```lua
-return an hardware class from a type string.
+return an hardware class from a type string or nil if not found
 ```
   
   
