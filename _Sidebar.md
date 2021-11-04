@@ -10,7 +10,7 @@
 - [Methods](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerMod-Methods)
 - [Events](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerMod-Events)
 - [Utilities](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerUtils)
-- [SoundManager]()
+- [SoundManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/Audio-SoundManager)
 
 ## Classes
 - [Computer]()
