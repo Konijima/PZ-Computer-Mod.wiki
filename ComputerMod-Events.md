@@ -14,7 +14,7 @@ ComputerMod.AddEvent("OnComputerAfterBoot", OnComputerAfterBoot)
 ```
   
   
-## Trigger an Event
+## Trigger Event
 ```lua
 local computer = Computer:new(computerIsoObject)
 ComputerMod.TriggerEvent("OnComputerAfterBoot", computer)
