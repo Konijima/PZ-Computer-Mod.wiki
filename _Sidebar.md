@@ -10,6 +10,7 @@
 - [Methods]()
 - [Events]()
 - [Utilities]()
+- [SoundManager]()
 
 ## Classes
 - [Computer]()
