@@ -3,14 +3,14 @@
 function OnComputerAfterBoot(computer)
     print("Computer has booted!")
 end  
-AddEvent("OnComputerAfterBoot", OnComputerAfterBoot)
+ComputerMod.AddEvent("OnComputerAfterBoot", OnComputerAfterBoot)
 ```
   
   
 ## Trigger an Event
 ```lua
 local computer = Computer:new(computerIsoObject)
-TriggerEvent("OnComputerAfterBoot", computer)
+ComputerMod.TriggerEvent("OnComputerAfterBoot", computer)
 ```
   
   
