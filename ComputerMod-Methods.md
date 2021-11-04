@@ -10,11 +10,13 @@ require("Computer/ComputerMod")
   
 ComputerMod.**GetAllHardwareTypes()**  
 ```lua
+Return all Hardware classes.
 ```
   
   
-ComputerMod.**GetHardwareType()**  
+ComputerMod.**GetHardwareType(type string)**  
 ```lua
+Return an Hardware class by it's type.
 ```
   
   
