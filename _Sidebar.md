@@ -13,7 +13,7 @@
 - [SoundManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/Audio-SoundManager)
 
 ## Classes
-- [Computer]()
+- [Computer](https://github.com/Konijima/PZ-Computer-Mod/wiki/Classes-Computer)
 - [Hardware]()
 - [Drive]()
 - [Medium]()
