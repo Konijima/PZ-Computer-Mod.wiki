@@ -1,0 +1,1 @@
+![Computer Banner](https://github.com/Konijima/PZ-Computer-Mod/blob/main/miscs/Computer2.0.png?raw=true)
