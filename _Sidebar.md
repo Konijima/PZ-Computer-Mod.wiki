@@ -3,7 +3,7 @@
 - [Best practices]()
 
 ## Creating Addon
-- [How-to]()
+- [How-to](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerAddon)
 - [Example](https://github.com/Konijima/PZ-Computer-Addon)
 
 ## ComputerMod
