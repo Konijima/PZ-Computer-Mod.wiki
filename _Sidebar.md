@@ -1,5 +1,5 @@
 ## Introduction
-- [Requirements](https://github.com/Konijima/PZ-Computer-Mod/wiki/Requirements)
+- [Home](https://github.com/Konijima/PZ-Computer-Mod/wiki)
 - [Best practices](https://github.com/Konijima/PZ-Computer-Mod/wiki/Best-practices)
 
 ## Creating Addon
