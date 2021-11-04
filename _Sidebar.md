@@ -17,6 +17,6 @@
 - [Creating Custom Hardware](https://github.com/Konijima/PZ-Computer-Mod/wiki/Creating-Custom-Hardware)
 - [Creating Custom Drive](https://github.com/Konijima/PZ-Computer-Mod/wiki/Creating-Custom-Drive)
 - [Creating Custom Medium](https://github.com/Konijima/PZ-Computer-Mod/wiki/Creating-Custom-Medium)
-- [File]()
+- [File](https://github.com/Konijima/PZ-Computer-Mod/wiki/File)
 - [Game]()
 - [Software]()
