@@ -1,6 +1,6 @@
 ## Require
   
-To use the **ComputerMod** you must require it in your script file.
+To use **ComputerMod** you must require it in your script file.
 ```lua
 require("Computer/ComputerMod")
 ```
