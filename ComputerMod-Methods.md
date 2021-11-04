@@ -8,149 +8,150 @@ require("Computer/ComputerMod")
   
 ## All Methods
   
-ComputerMod.**GetAllHardwareTypes**()  
+### ComputerMod.GetAllHardwareTypes()  
 ```lua
 return a table with all available hardware classes
 ```
   
   
-ComputerMod.**GetHardwareType**(type string)  
+### ComputerMod.GetHardwareType(type)  
 ```lua
-return an hardware class from a type string or nil if not found
+type: string
+return an hardware class from a type or nil if none is found
 ```
   
   
-ComputerMod.**GetAllDriveTypes**()  
-```lua
-```
-  
-  
-ComputerMod.**GetDriveType**()  
+### ComputerMod.GetAllDriveTypes()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllMediumTypes**()  
+### ComputerMod.GetDriveType()  
 ```lua
 ```
   
   
-ComputerMod.**GetMediumType**()  
+### ComputerMod.GetAllMediumTypes()  
 ```lua
 ```
   
   
-ComputerMod.**CreateAddon**()  
+### ComputerMod.GetMediumType()  
 ```lua
 ```
   
   
-ComputerMod.**AddAddon**()  
+### ComputerMod.CreateAddon()  
 ```lua
 ```
   
   
-ComputerMod.**AddEvent**()  
+### ComputerMod.AddAddon()  
 ```lua
 ```
   
   
-ComputerMod.**RemoveEvent**()  
+### ComputerMod.AddEvent()  
 ```lua
 ```
   
   
-ComputerMod.**TriggerEvent**()  
+### ComputerMod.RemoveEvent()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllBiosSettings**()  
+### ComputerMod.TriggerEvent()  
 ```lua
 ```
   
   
-ComputerMod.**GetBiosSettingByKey**()  
+### ComputerMod.GetAllBiosSettings()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllGameFormats**()  
+### ComputerMod.GetBiosSettingByKey()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllSoftwareTypes**()  
+### ComputerMod.GetAllGameFormats()  
 ```lua
 ```
   
   
-ComputerMod.**GetFileByIndex**()  
+### ComputerMod.GetAllSoftwareTypes()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllFiles**()  
+### ComputerMod.GetFileByIndex()  
 ```lua
 ```
   
   
-ComputerMod.**GetRandomFile**()  
+### ComputerMod.GetAllFiles()  
 ```lua
 ```
   
   
-ComputerMod.**GetGameById**()  
+### ComputerMod.GetRandomFile()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllGames**()  
+### ComputerMod.GetGameById()  
 ```lua
 ```
   
   
-ComputerMod.**GetRandomGame**()  
+### ComputerMod.GetAllGames()  
 ```lua
 ```
   
   
-ComputerMod.**GetSoftwareById**()  
+### ComputerMod.GetRandomGame()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllSoftwares**()  
+### ComputerMod.GetSoftwareById()  
 ```lua
 ```
   
   
-ComputerMod.**GetRandomSoftware**()  
+### ComputerMod.GetAllSoftwares()  
 ```lua
 ```
   
   
-ComputerMod.**GetComputerOnSquare**()  
+### ComputerMod.GetRandomSoftware()  
 ```lua
 ```
   
   
-ComputerMod.**GetComputerAtPosition**()  
+### ComputerMod.GetComputerOnSquare()  
 ```lua
 ```
   
   
-ComputerMod.**GetAllKnownComputerLocations**()  
+### ComputerMod.GetComputerAtPosition()  
 ```lua
 ```
   
   
-ComputerMod.**GetComputerStateAtPosition**()  
+### ComputerMod.GetAllKnownComputerLocations()  
 ```lua
 ```
   
   
-ComputerMod.**GetComputerStateOnSquare**()  
+### ComputerMod.GetComputerStateAtPosition()  
+```lua
+```
+  
+  
+### ComputerMod.GetComputerStateOnSquare()  
 ```lua
 ```
   
