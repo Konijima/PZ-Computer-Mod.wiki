@@ -11,8 +11,8 @@
 - [Methods](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerMod-Methods)
 - [Events](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerMod-Events)
 - [Utilities](https://github.com/Konijima/PZ-Computer-Mod/wiki/ComputerUtils)
-- [LightManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/Light-SoundManager)
-- [SoundManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/Audio-SoundManager)
+- [LightManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/LightManager)
+- [SoundManager](https://github.com/Konijima/PZ-Computer-Mod/wiki/SoundManager)
 
 ## Classes
 - [Computer](https://github.com/Konijima/PZ-Computer-Mod/wiki/Classes-Computer)
